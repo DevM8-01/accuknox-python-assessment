@@ -11,7 +11,9 @@
 
 * [problem3.py](problem3.py): in this problem i created a new list of data and stored it in a file called users.csv after that i created the a database called users.db then i read the inputted data from the csv file and
   inserted into the database column name and email and then i selected all the data in the database then i fetched all and printed
+* Most Complex Python Code: https://github.com/devm8tree/GoldBotPro/blob/main/GoldBotPro.py
 
+* Most Complex Database Code: https://github.com/devm8tree/kratius-security-lab/blob/main/SUPABASE_SETUP.sql (just updated and pushed with all 4 tables, RLS policies, composite indexes, auth.users trigger, and SECURITY DEFINER RPC functions!)
 
   ## Assumptions
 
